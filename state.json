@@ -171,7 +171,10 @@
         "title": "LEGO Star Wars: Revenge of the Sith ARC-170 Starfighter Spaceship 75402",
         "url": "https://www.costco.ca/p/-/lego-star-wars-revenge-of-the-sith-arc-170-starfighter-spaceship-75402/4000352338?langId=-24",
         "price": 79.99,
-        "availability": "INSTOCK"
+        "availability": "NOSTOCK",
+        "changes": [
+            "Availability changed: INSTOCK -> NOSTOCK"
+        ]
     },
     "1662186": {
         "title": "LEGO Disney and Pixar \u2018Up' House 43217",
