@@ -135,7 +135,10 @@
         "title": "LEGO Ideas Home Alone 21330",
         "url": "https://www.costco.ca/p/-/lego-ideas-home-alone-21330-with-bonus-lego-harry-potter-chomping-monster-book-of-monsters-76449/4000062224?langId=-24",
         "price": 379,
-        "availability": "INSTOCK"
+        "availability": "NOSTOCK",
+        "changes": [
+            "Availability changed: INSTOCK -> NOSTOCK"
+        ]
     },
     "2510295": {
         "title": "LEGO Art Hokusai \u2013 The Great Wave 31208",
