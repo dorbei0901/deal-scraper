@@ -57,7 +57,10 @@
         "title": "LEGO Architecture Neuschwanstein Castle 21063",
         "url": "https://www.costco.ca/p/-/lego-architecture-neuschwanstein-castle-21063-with-bonus-lego-icons-leonardo-da-vincis-flying-machine-ornithopter-10363/4000394072",
         "price": 349,
-        "availability": "INSTOCK"
+        "availability": "NOSTOCK",
+        "changes": [
+            "Availability changed: INSTOCK -> NOSTOCK"
+        ]
     },
     "2676344": {
         "title": "LEGO Marvel Iron Man Mark 3",
